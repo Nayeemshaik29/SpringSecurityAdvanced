@@ -1,5 +1,7 @@
 # Spring Security Advanced 🛡️
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Security Advanced banner"/></p>
+
 > Public home for my **advanced Spring Security** notes: refresh tokens, OAuth2 login, JWT session management, authorities and method security.
 
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity)
