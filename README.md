@@ -30,4 +30,4 @@ The JWT filter chain this builds on is in [Spring-Security](https://github.com/N
 ## Author
 
 **Shaik Nayeem Basha**, Associate Software Engineer.
-[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/nayeem-shaik29/)
