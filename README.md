@@ -1,26 +1,33 @@
-# Spring Security Advanced 🛡️
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Spring Security Advanced: planned notes on the token lifecycle, from login to a refreshed access token.">
+  </picture>
+</p>
 
-<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Security Advanced banner"/></p>
+> **Status: no content yet.** This repository only holds this README. The topics below are planned.
 
-> Public home for my **advanced Spring Security** notes: refresh tokens, OAuth2 login, JWT session management, authorities and method security.
+Notes on the second half of Spring Security.
 
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity)
-![Status](https://img.shields.io/badge/status-notes%20coming-F28C28)
+![Spring Security](https://img.shields.io/badge/Spring_Security-0E2F2A?logo=springsecurity&logoColor=FFC9A3)
+![Status](https://img.shields.io/badge/status-planned-FFC9A3?labelColor=0E2F2A)
 
-## 📚 Planned content
+## Planned topics
 
-- Access token vs refresh token, and what to do when a refresh token is compromised
-- OAuth2 client authentication (Google, GitHub)
-- JWT session management flow
-- Role vs authority, `@Secured` vs `@PreAuthorize`
-
-## 🔗 Related repositories
-
-| Repo | What |
+| Topic | The question it answers |
 |---|---|
-| [Spring-Security](https://github.com/Nayeemshaik29/Spring-Security) | Fundamentals and JWT filter chain |
-| [SentinelBank](https://github.com/Nayeemshaik29/SentinelBank) | Security applied in a real banking microservice platform |
+| Access and refresh tokens | Why not one long-lived token, and what if a refresh token leaks? |
+| OAuth2 client login | How does sign-in with Google or GitHub work? |
+| JWT session management | How do you keep sessions per device and rotate refresh tokens? |
+| Roles and authorities | What is the difference between a role and an authority? |
+| Method security | `@Secured` or `@PreAuthorize`? |
 
----
+## Start with the basics
 
-<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
+The JWT filter chain this builds on is in [Spring-Security](https://github.com/Nayeemshaik29/Spring-Security).
+
+## Author
+
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
